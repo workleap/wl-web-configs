@@ -378,7 +378,7 @@ Both jobs install with `--frozen-lockfile --ignore-scripts` and restore no GitHu
 
 No test enforces these rules, so check them when you review a change to the workflow. Every action and command added to the `release` job gets the publishing identity. For the same reason, a package must not define a script pnpm runs on publish (`prepack`, `prepublishOnly`, ...), and a package that needs an install script to build must not get it by removing `--ignore-scripts`: run that script explicitly in the `build` job.
 
-The workflows that run an agent (`claude.yml`, `update-dependencies.yml`) have no step that saves a cache, so their runs do not fill the caches the other workflows restore on `main`.
+The workflows that run an agent (`update-dependencies.yml`, `sync-agent-skill.yml`) have no step that saves a cache, so their runs do not fill the caches the other workflows restore on `main`.
 
 ### CI
 
