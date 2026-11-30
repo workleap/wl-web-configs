@@ -79,7 +79,6 @@ jobs:
           # checkHumanActor rejects non-User actors unconditionally; allowed_bots is
           # the only way to authorize this dispatch pattern.
           allowed_bots: "github-actions"
-          show_full_output: true
           claude_args: >-
             --max-turns 100
             --allowedTools "Edit,Read,Write,Glob,Grep,Task,Bash(git:*),Bash(gh:*),Bash(node ./scripts/validate-package-skills.ts)"
