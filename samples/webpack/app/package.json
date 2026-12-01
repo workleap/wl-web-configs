@@ -23,7 +23,7 @@
         "@webpack-sample/tsup-lib": "workspace:*",
         "react": "19.3.1",
         "react-dom": "19.3.1",
-        "react-router": "8.5.1"
+        "react-router": "8.5.2"
     },
     "devDependencies": {
         "@swc/core": "1.16.22",
@@ -46,14 +46,14 @@
         "identity-obj-proxy": "3.0.0",
         "jest": "30.5.2",
         "jest-environment-jsdom": "30.5.2",
-        "msw": "3.0.6",
+        "msw": "3.0.7",
         "nodemon": "3.1.14",
         "postcss": "8.5.33",
         "prettier": "3.10.1",
-        "stylelint": "18.0.0",
+        "stylelint": "18.1.0",
         "ts-node": "10.9.2",
         "typescript": "7.0.2",
-        "webpack": "5.112.2",
+        "webpack": "5.113.0",
         "webpack-cli": "7.3.1",
         "webpack-dev-server": "5.2.4"
     },

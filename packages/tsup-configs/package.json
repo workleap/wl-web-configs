@@ -33,13 +33,13 @@
         "test": "vitest --config vitest.config.ts --no-watch"
     },
     "devDependencies": {
-        "@rsbuild/core": "2.3.3",
+        "@rsbuild/core": "2.3.4",
         "@rslib/core": "1.0.7",
         "@types/node": "26.6.6",
         "@workleap/rslib-configs": "workspace:*",
         "@workleap/typescript-configs": "workspace:*",
         "typescript": "7.0.2",
-        "vitest": "5.1.0"
+        "vitest": "5.1.1"
     },
     "peerDependencies": {
         "tsup": "^9.0.0",
