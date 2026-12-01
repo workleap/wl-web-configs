@@ -1,5 +1,11 @@
 # @workleap/postcss-configs
 
+## 1.1.16
+
+### Patch Changes
+
+- [#547](https://github.com/workleap/wl-web-configs/pull/547) [`4640785`](https://github.com/workleap/wl-web-configs/commit/4640785e90284186dfe12408792034f49a02816e) Thanks [@claude](https://github.com/apps/claude)! - Updated dependencies to their latest versions.
+
 ## 1.1.15
 
 ### Patch Changes
