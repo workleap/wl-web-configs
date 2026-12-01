@@ -42,7 +42,7 @@
         "@types/node": "26.6.6",
         "@workleap/typescript-configs": "workspace:*",
         "typescript": "7.0.2",
-        "vitest": "5.1.0"
+        "vitest": "5.1.1"
     },
     "peerDependencies": {
         "@rslib/core": "^1.0.7"

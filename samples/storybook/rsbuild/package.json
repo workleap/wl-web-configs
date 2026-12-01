@@ -15,11 +15,11 @@
         "react-dom": "19.3.1"
     },
     "devDependencies": {
-        "@rsbuild/core": "2.3.3",
-        "@rspack/core": "2.3.3",
-        "@storybook/addon-a11y": "10.6.7",
-        "@storybook/addon-links": "10.6.7",
-        "@storybook/react": "10.6.7",
+        "@rsbuild/core": "2.3.4",
+        "@rspack/core": "2.3.4",
+        "@storybook/addon-a11y": "10.6.8",
+        "@storybook/addon-links": "10.6.8",
+        "@storybook/react": "10.6.8",
         "@types/node": "26.6.6",
         "@types/react": "19.3.0",
         "@types/react-dom": "19.3.0",
@@ -28,8 +28,8 @@
         "@workleap/typescript-configs": "workspace:*",
         "browserslist": "4.29.6",
         "http-server": "14.1.1",
-        "storybook": "10.6.7",
-        "storybook-react-rsbuild": "3.6.3",
+        "storybook": "10.6.8",
+        "storybook-react-rsbuild": "3.6.4",
         "typescript": "7.0.2"
     }
 }
