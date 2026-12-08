@@ -3,10 +3,11 @@
   "skills": {
     "agent-browser": {
       "source": "vercel-labs/agent-browser",
-      "ref": "4f2b61ad674ea8e7928d841a0f1b32842109b1cb",
+      "ref": "4720bc3dd73f2c8f7c84f415adfa560330b924c4",
+      "commit": "4720bc3dd73f2c8f7c84f415adfa560330b924c4",
       "sourceType": "github",
       "skillPath": "skills/agent-browser/SKILL.md",
-      "computedHash": "c3d8b82b1b229c3697cf5f21b5202375a7e6aea21c7059ab30f0bc6972664a98",
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
       "installMode": "copy"
     },
     "git-commit": {

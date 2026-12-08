@@ -37,8 +37,8 @@
         "stylelint-prettier": "^5.1.0"
     },
     "devDependencies": {
-        "@rslib/core": "1.0.7",
-        "@types/node": "26.6.6",
+        "@rslib/core": "1.1.0",
+        "@types/node": "26.6.11",
         "@workleap/rslib-configs": "workspace:*",
         "@workleap/typescript-configs": "workspace:*",
         "prettier": "3.10.1",
