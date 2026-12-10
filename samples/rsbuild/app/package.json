@@ -24,14 +24,14 @@
         "@rsbuild-sample/rslib-lib": "workspace:*",
         "react": "19.3.1",
         "react-dom": "19.3.1",
-        "react-router": "8.5.2"
+        "react-router": "8.5.3"
     },
     "devDependencies": {
-        "@rsbuild/core": "2.3.4",
-        "@rspack/core": "2.3.4",
+        "@rsbuild/core": "2.3.7",
+        "@rspack/core": "2.3.5",
         "@testing-library/react": "16.3.3",
-        "@types/node": "26.6.6",
-        "@types/react": "19.3.0",
+        "@types/node": "26.6.11",
+        "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "@vitejs/plugin-react": "6.3.0",
         "@workleap/browserslist-config": "workspace:*",
@@ -42,12 +42,12 @@
         "cross-env": "10.1.0",
         "happy-dom": "21.0.4",
         "http-server": "14.1.1",
-        "msw": "3.0.7",
-        "netlify-cli": "27.20.1",
+        "msw": "3.0.8",
+        "netlify-cli": "27.22.0",
         "prettier": "3.10.1",
         "stylelint": "18.1.0",
         "typescript": "7.0.2",
-        "vitest": "5.1.1"
+        "vitest": "5.1.2"
     },
     "msw": {
         "workerDirectory": "public"

@@ -23,7 +23,7 @@
         "typecheck": "tsc"
     },
     "devDependencies": {
-        "@types/node": "26.6.6",
+        "@types/node": "26.6.11",
         "@workleap/tsup-configs": "workspace:*",
         "@workleap/typescript-configs": "workspace:*",
         "tsup": "9.0.0",
