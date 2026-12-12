@@ -1,5 +1,11 @@
 # @workleap/webpack-configs
 
+## 1.6.23
+
+### Patch Changes
+
+- [#550](https://github.com/workleap/wl-web-configs/pull/550) [`b26b715`](https://github.com/workleap/wl-web-configs/commit/b26b71530626772ad172ef23c56335ee2ce7ea43) Thanks [@claude](https://github.com/apps/claude)! - Updated dependencies to their latest versions.
+
 ## 1.6.22
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @workleap/rsbuild-configs
 
+## 5.1.6
+
+### Patch Changes
+
+- [#550](https://github.com/workleap/wl-web-configs/pull/550) [`b26b715`](https://github.com/workleap/wl-web-configs/commit/b26b71530626772ad172ef23c56335ee2ce7ea43) Thanks [@claude](https://github.com/apps/claude)! - Updated dependencies to their latest versions.
+
 ## 5.1.5
 
 ### Patch Changes
