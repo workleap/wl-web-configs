@@ -39,8 +39,8 @@
         "test": "vitest --config vitest.config.ts --no-watch"
     },
     "devDependencies": {
-        "@rsbuild/core": "2.3.7",
-        "@rslib/core": "1.1.0",
+        "@rsbuild/core": "2.3.9",
+        "@rslib/core": "1.1.1",
         "@types/node": "26.6.11",
         "@workleap/rslib-configs": "workspace:*",
         "@workleap/typescript-configs": "workspace:*",
@@ -48,7 +48,7 @@
         "vitest": "5.1.2"
     },
     "peerDependencies": {
-        "@swc/core": "^1.16.22",
+        "@swc/core": "^1.16.30",
         "@swc/helpers": "^0.5.24",
         "@swc/jest": "^0.2.39",
         "browserslist": "^4.29.6"
