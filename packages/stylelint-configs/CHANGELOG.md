@@ -1,5 +1,11 @@
 # @workleap/stylelint-config
 
+## 3.0.3
+
+### Patch Changes
+
+- [#552](https://github.com/workleap/wl-web-configs/pull/552) [`e845bb8`](https://github.com/workleap/wl-web-configs/commit/e845bb8ef3b4310a0a4d4ad099ca0e9c15998fda) Thanks [@claude](https://github.com/apps/claude)! - Updated dependencies to their latest versions.
+
 ## 3.0.2
 
 ### Patch Changes
