@@ -1,54 +1,54 @@
 {
-  "version": 2,
   "skills": {
     "agent-browser": {
-      "source": "vercel-labs/agent-browser",
-      "ref": "4720bc3dd73f2c8f7c84f415adfa560330b924c4",
-      "commit": "4720bc3dd73f2c8f7c84f415adfa560330b924c4",
-      "sourceType": "github",
+      "commit": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
+      "computedHash": "36cf8ad2cbff53497cd8d3033903cd1f4221f89d26c1c975a7fef01a2e630172",
+      "installMode": "copy",
+      "ref": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
       "skillPath": "skills/agent-browser/SKILL.md",
-      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
-      "installMode": "copy"
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
     },
     "git-commit": {
-      "source": "github/awesome-copilot",
-      "ref": "a8940549dcf7258a2cdaa0b7fc9a9ac7fceec466",
-      "sourceType": "github",
-      "skillPath": "skills/git-commit/SKILL.md",
       "computedHash": "90716f49501831c6c0679509b295495021eae83923d6a39035ce7c2d9cd2e8f2",
-      "installMode": "copy"
+      "installMode": "copy",
+      "ref": "a8940549dcf7258a2cdaa0b7fc9a9ac7fceec466",
+      "skillPath": "skills/git-commit/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
     },
     "pnpm": {
-      "source": "antfu/skills",
-      "ref": "a702c8d4f94ed44de3a9b148f2dd6019e1076dcb",
-      "sourceType": "github",
-      "skillPath": "skills/pnpm/SKILL.md",
       "computedHash": "fb4c2b0f98b1e651fb217f2070e3782f2fa58fd7d9fb2745e9fefaf945b8c60e",
-      "installMode": "copy"
+      "installMode": "copy",
+      "ref": "a702c8d4f94ed44de3a9b148f2dd6019e1076dcb",
+      "skillPath": "skills/pnpm/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github"
     },
     "rsbuild-best-practices": {
-      "source": "rstackjs/agent-skills",
-      "ref": "50cd2ed8938501ff3067be8383621bba314642d5",
-      "sourceType": "github",
-      "skillPath": "skills/rsbuild-best-practices/SKILL.md",
       "computedHash": "dce08fd21a5a49c8e2ba9e3d9b621aac83ce48d317cd20a00ed133b8742e7a90",
-      "installMode": "copy"
+      "installMode": "copy",
+      "ref": "50cd2ed8938501ff3067be8383621bba314642d5",
+      "skillPath": "skills/rsbuild-best-practices/SKILL.md",
+      "source": "rstackjs/agent-skills",
+      "sourceType": "github"
     },
     "turborepo": {
-      "source": "vercel/turborepo",
-      "ref": "b19f6a59ccd89ef98cae5e4d8b30e89489fc00f1",
-      "sourceType": "github",
-      "skillPath": "skills/turborepo/SKILL.md",
       "computedHash": "49bb6427015253ce5d93f15dfa6c9ade3f8528f0fbe54769b6da1e1458f058d4",
-      "installMode": "copy"
+      "installMode": "copy",
+      "ref": "b19f6a59ccd89ef98cae5e4d8b30e89489fc00f1",
+      "skillPath": "skills/turborepo/SKILL.md",
+      "source": "vercel/turborepo",
+      "sourceType": "github"
     },
     "vitest": {
-      "source": "antfu/skills",
-      "ref": "8886fe2d385d3644cbb47e46ae9cb1cf09307d3b",
-      "sourceType": "github",
-      "skillPath": "skills/vitest/SKILL.md",
       "computedHash": "bd95e41d66d76da9008893c9bc48c30f0a68f352cd2b00017767f5e4c129501d",
-      "installMode": "copy"
+      "installMode": "copy",
+      "ref": "8886fe2d385d3644cbb47e46ae9cb1cf09307d3b",
+      "skillPath": "skills/vitest/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
