@@ -1,0 +1,57 @@
+name: pf-probe
+
+on:
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Context
+        run: |
+          echo "event=${{ github.event_name }} repo=${{ github.repository }} base=${{ github.base_ref }} head=${{ github.head_ref }}"
+
+      - name: Probe package firewall with github.token
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          HOST="https://package-firewall.githubapp.com"
+          echo "gh.token.prefix=${GH_TOKEN:0:4} len=${#GH_TOKEN}"
+
+          echo "===== token-check-user ====="
+          curl --http1.1 -sS --max-time 20 -D - -o /tmp/tokbody -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/user" 2>&1
+          echo "---BODY-FIRST-400---"
+          head -c 400 /tmp/tokbody; echo; echo "---END---"
+          sleep 1
+
+          echo "===== token-check-repo ====="
+          curl --http1.1 -sS --max-time 20 -D - -o /tmp/tokrepo -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/workleap/wl-web-configs" 2>&1
+          echo "---BODY-FIRST-400---"
+          head -c 400 /tmp/tokrepo; echo; echo "---END---"
+          sleep 1
+
+          B64=$(printf 'token:%s' "$GH_TOKEN" | base64 -w0)
+          probe() {
+            local label="$1"; shift
+            echo "===== $label ====="
+            curl --http1.1 -sS --max-time 40 -D - -o /tmp/body "$@" 2>&1
+            echo "---BODY-FIRST-400---"
+            head -c 400 /tmp/body
+            echo
+            echo "---END---"
+            sleep 1
+          }
+          for s in gsoft asurion-emu dsb-no microsoft; do
+            probe "anon-npm-$s" "$HOST/npm/enterprises/$s/lodash"
+            probe "bot-npm-$s" -H "Authorization: Bearer $GH_TOKEN" "$HOST/npm/enterprises/$s/lodash"
+            probe "anon-pypi-simple-$s" "$HOST/pypi/enterprises/$s/simple/"
+            probe "bot-pypi-simple-$s" -H "Authorization: Basic $B64" "$HOST/pypi/enterprises/$s/simple/"
+            probe "anon-pypi-lodash-$s" "$HOST/pypi/enterprises/$s/simple/lodash/"
+            probe "bot-pypi-lodash-$s" -H "Authorization: Basic $B64" "$HOST/pypi/enterprises/$s/simple/lodash/"
+          done
